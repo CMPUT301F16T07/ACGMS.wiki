@@ -14,4 +14,3 @@ To start the process, a rider must describe the starting point and end point of 
 * [Glossary](https://github.com/CMPUT301F16T07/ACGMS/wiki/Glossary)
 
   
-<h3>User Cases Tests <a href="https://github.com/CMPUT301F16T07/ACGMS/blob/master/app/src/androidTest/java/ca/ualberta/mmcote/alfred/MainActivityTest.java">Here</a></h3>
