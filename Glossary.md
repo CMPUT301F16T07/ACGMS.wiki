@@ -46,6 +46,6 @@ Email Icon: allows the user to press the email icon and instantly email the driv
 
 Address <a href="https://en.wikipedia.org/wiki/Cache_(computing)">Cache</a>: This address cache will hold the most recent addresses to save time, going from one location to the next.
   
-<h3>External Sources</h3>:
+<h3>External Sources</h3>
 - <a href="https://en.wikipedia.org/wiki/Geolocation">https://en.wikipedia.org/wiki/Geolocation</a>
 - <a href="https://en.wikipedia.org/wiki/Cache_(computing)">https://en.wikipedia.org/wiki/Cache_(computing)</a>
