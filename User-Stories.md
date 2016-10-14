@@ -42,21 +42,21 @@ As a user, I want to, when a username is presented for a thing, retrieve and sho
 
 **Searching**  
 
-US 04.01.01  
+[US 04.01.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-04.01.01)  
 As a driver, I want to browse and search for open requests by geo-location.  
 
-US 04.02.01  
+[US 04.02.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-04.02.01)  
 As a driver, I want to browse and search for open requests by keyword.  
 
 **Accepting**  
 
-US 05.01.01  
+[US 05.01.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-05.01.01)  
 As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.  
 
-US 05.02.01  
+[US 05.02.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-05.02.01)  
 As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.  
 
-US 05.03.01  
+[US 05.03.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-05.03.01)  
 As a driver, I want to see if my acceptance was accepted.  
 
 US 05.04.01  
