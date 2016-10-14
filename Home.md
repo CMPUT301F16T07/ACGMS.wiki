@@ -8,3 +8,6 @@ To start the process, a rider must describe the starting point and end point of 
 
 ###Links to other pages of the wiki:
 * [Storyboard](https://github.com/CMPUT301F16T07/ACGMS/blob/master/docs/storyBoard1.pdf)
+* [Glossary](https://github.com/CMPUT301F16T07/ACGMS/wiki/Glossary)
+* [Release Planning](https://github.com/CMPUT301F16T07/ACGMS/wiki/Release-Planning)
+* [User Stories](https://github.com/CMPUT301F16T07/ACGMS/wiki/User-Stories)
