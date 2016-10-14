@@ -37,15 +37,15 @@ tartup cost, distance cost, and estimated time of travel cost. Although this is 
 **Profile Icon**: is here to show you all of your profile info and also be able to edit previously entered info.
 <br><br>
 
-Settings Icon: to show you all of the settings, and also includes changing between being a rider and a driver.
+**Settings Icon**: to show you all of the settings, and also includes changing between being a rider and a driver.
+<br><br>
 
+**Phone Icon**: allows the user to press the phone icon and instantly call the driver if you are the rider, and vice versa.
+<br><br>
+**Email Icon**: allows the user to press the email icon and instantly email the driver if you are the rider, and vice versa.
 
-Phone Icon: allows the user to press the phone icon and instantly call the driver if you are the rider, and vice versa.
-
-Email Icon: allows the user to press the email icon and instantly email the driver if you are the rider, and vice versa.
-
-Address <a href="https://en.wikipedia.org/wiki/Cache_(computing)">Cache</a>: This address cache will hold the most recent addresses to save time, going from one location to the next.
-  
+**Address <a href="https://en.wikipedia.org/wiki/Cache_(computing)">Cache</a>**: This address cache will hold the most recent addresses to save time, going from one location to the next.
+  <br><br>
 <h3>External Sources</h3>
 - <a href="https://en.wikipedia.org/wiki/Geolocation">https://en.wikipedia.org/wiki/Geolocation</a>
 - <a href="https://en.wikipedia.org/wiki/Cache_(computing)">https://en.wikipedia.org/wiki/Cache_(computing)</a>
