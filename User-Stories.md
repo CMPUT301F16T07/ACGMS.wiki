@@ -26,18 +26,18 @@ As a rider, I want to confirm a driver's acceptance. This allows us to choose fr
 
 **Status**  
 
-US 02.01.01  
+[US 02.01.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-02.01.01)  
 As a rider or driver, I want to see the status of a request that I am involved in  
 
 **User profile**  
 
-US 03.01.01  
+[US 03.01.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-03.01.01)  
 As a user, I want a profile with a unique username and my contact information.  
 
-US 03.02.01  
+[US 03.02.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-03.02.01)  
 As a user, I want to edit the contact information in my profile.  
 
-US 03.03.01  
+[US 03.03.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-03.03.01)  
 As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.  
 
 **Searching**  
