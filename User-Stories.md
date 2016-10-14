@@ -59,26 +59,26 @@ As a driver, I want to view a list of things I have accepted that are pending, e
 [US 05.03.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-05.03.01)  
 As a driver, I want to see if my acceptance was accepted.  
 
-US 05.04.01  
+[US 05.04.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-05.04.01)  
 As a driver, I want to be notified if my ride offer was accepted.  
 
 **Offline behavior**  
 
-US 08.01.01  
+[US 08.01.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-08.01.01)  
 As an driver, I want to see requests that I already accepted while offline.  
 
-US 08.02.01  
+[US 08.02.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-08.02.01)  
 As a rider, I want to see requests that I have made while offline.  
 
-US 08.03.01  
+[US 08.03.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-08.03.01)  
 As a rider, I want to make requests that will be sent once I get connectivity again.  
 
-US 08.04.01  
+[US 08.04.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-08.04.01)  
 As a driver, I want to accept requests that will be sent once I get connectivity again.  
 
 **Location**  
-US 10.01.01   
+[US 10.01.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-10.01.01)   
 As a rider, I want to specify a start and end geo locations on a map for a request.  
 
-US 10.02.01  
+[US 10.02.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-10.02.01)  
 As a driver, I want to view start and end geo locations on a map for a request.
