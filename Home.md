@@ -8,7 +8,7 @@ To start the process, a rider must describe the starting point and end point of 
 
 ###Links to other pages of the wiki:
 * [User Stories](https://github.com/CMPUT301F16T07/ACGMS/wiki/User-Stories)
-* [Storyboard](https://github.com/CMPUT301F16T07/ACGMS/blob/master/docs/storyBoard1.pdf)
+* [Storyboard](https://github.com/CMPUT301F16T07/ACGMS/blob/master/docs/storyBoard1.pdf) Click on link and download the image.If you zoom in, might take some time to buffer the image and make it clear
 * [User Test Cases](https://github.com/CMPUT301F16T07/ACGMS/blob/master/app/src/androidTest/java/ca/ualberta/mmcote/alfred/MainActivityTest.java)
 * [Release Planning](https://github.com/CMPUT301F16T07/ACGMS/wiki/Release-Planning)
 * [Glossary](https://github.com/CMPUT301F16T07/ACGMS/wiki/Glossary)
