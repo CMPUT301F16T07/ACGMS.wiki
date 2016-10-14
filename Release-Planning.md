@@ -1,12 +1,12 @@
 #RELEASE PLANNING:
-    We have rated use cases on a scale of 1-5, 5 being the most important and 1 being the least important. 
+We have rated use cases on a scale of 1-5, 5 being the most important and 1 being the least important. 
 
 We classify everything rated 4 and 5 as 'must-do' features for the project part 4 deadline. Use cases rated 3 are classified as 'should-do' features for the project part 4 deadline.
 
 We classify everything rated 1-2 as not significant for the project part 4 deadline and will be deferred for project part 5
 
-##Tasks to be done by Project 4 deadline:
-#Planned ‘Must-do’ features:
+#Tasks to be done by Project 4 deadline:
+##Planned ‘Must-do’ features:
 User story that must be completed:
 	Users should be able to request and accept each other. 
 * As a rider, I want to request rides between two locations. 4
@@ -20,13 +20,13 @@ User story that must be completed:
 * As a rider, I want to see requests that I have made while offline. 4
 
 
-#Planned ‘should-do’ features
+##Planned ‘should-do’ features
 * As a rider, I want to be notified if my request is accepted. 3
 * As a rider, I want to cancel requests. 3
 * As a user, I want a profile with a unique username and my contact information. 3 (username is a must, contact info, maybe not)
 * As a driver, I want to be notified if my ride offer was accepted. 3
 
-##Release plan for project part 5:
+#Release plan for project part 5:
 * As a rider, I want to be able to phone or email the driver who accepted a request. 1
 * As a rider, I want an estimate of a fair fare to offer to drivers. 1
 * As a rider, I want to confirm the completion of a request and enable payment. 2
