@@ -44,6 +44,7 @@ Phone Icon: allows the user to press the phone icon and instantly call the drive
 
 Email Icon: allows the user to press the email icon and instantly email the driver if you are the rider, and vice versa.
 
+Address <a href="https://en.wikipedia.org/wiki/Cache_(computing)">Cache</a>: This address cache will hold the most recent addresses to save time, going from one location to the next.
 Sources:
 - <a href="https://en.wikipedia.org/wiki/Geolocation">https://en.wikipedia.org/wiki/Geolocation</a>
 - <a href="https://en.wikipedia.org/wiki/Cache_(computing)">https://en.wikipedia.org/wiki/Cache_(computing)</a>
