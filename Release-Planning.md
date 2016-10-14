@@ -9,33 +9,33 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
 #Planned ‘Must-do’ features:
 User story that must be completed:
 	Users should be able to request and accept each other. 
-*As a rider, I want to request rides between two locations. 4
-*As a rider, I want to see current requests I have open. 4
-*As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously. 5
-*As a rider or driver, I want to see the status of a request that I am involved in 4
-*As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. 5 (but not payment)
-*As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations. 4
-*As a driver, I want to see if my acceptance was accepted. 5
-*As an driver, I want to see requests that I already accepted while offline. 4
-*As a rider, I want to see requests that I have made while offline. 4
+* As a rider, I want to request rides between two locations. 4
+* As a rider, I want to see current requests I have open. 4
+* As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously. 5
+* As a rider or driver, I want to see the status of a request that I am involved in 4
+* As a driver,  I want to accept a request I agree with and accept that offered payment upon completion. 5 (but not payment)
+* As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations. 4
+* As a driver, I want to see if my acceptance was accepted. 5
+* As an driver, I want to see requests that I already accepted while offline. 4
+* As a rider, I want to see requests that I have made while offline. 4
 
 
 #Planned ‘should-do’ features
-*As a rider, I want to be notified if my request is accepted. 3
-*As a rider, I want to cancel requests. 3
-*As a user, I want a profile with a unique username and my contact information. 3 (username is a must, contact info, maybe not)
-*As a driver, I want to be notified if my ride offer was accepted. 3
+* As a rider, I want to be notified if my request is accepted. 3
+* As a rider, I want to cancel requests. 3
+* As a user, I want a profile with a unique username and my contact information. 3 (username is a must, contact info, maybe not)
+* As a driver, I want to be notified if my ride offer was accepted. 3
 
 ##Release plan for project part 5:
-*As a rider, I want to be able to phone or email the driver who accepted a request. 1
-*As a rider, I want an estimate of a fair fare to offer to drivers. 1
-*As a rider, I want to confirm the completion of a request and enable payment. 2
-*As a user, I want to edit the contact information in my profile. 1
-*As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.  1
-*As a driver, I want to browse and search for open requests by geo-location. 1
-*As a driver, I want to browse and search for open requests by keyword. 1
-*As a rider, I want to make requests that will be sent once I get connectivity again. 2
-*As a driver, I want to accept requests that will be sent once I get connectivity again. 2
-*As a rider, I want to specify a start and end geo locations on a map for a request. 1
-*As a driver, I want to view start and end geo locations on a map for a request. 1
+* As a rider, I want to be able to phone or email the driver who accepted a request. 1
+* As a rider, I want an estimate of a fair fare to offer to drivers. 1
+* As a rider, I want to confirm the completion of a request and enable payment. 2
+* As a user, I want to edit the contact information in my profile. 1
+* As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.  1
+* As a driver, I want to browse and search for open requests by geo-location. 1
+* As a driver, I want to browse and search for open requests by keyword. 1
+* As a rider, I want to make requests that will be sent once I get connectivity again. 2
+* As a driver, I want to accept requests that will be sent once I get connectivity again. 2
+* As a rider, I want to specify a start and end geo locations on a map for a request. 1
+* As a driver, I want to view start and end geo locations on a map for a request. 1
 
