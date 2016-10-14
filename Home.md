@@ -7,7 +7,7 @@ Alfred is a simple android application that allows users to perform ride-sharing
 To start the process, a rider must describe the starting point and end point of their ride, as well as suggesting a price of the entire trip. A driver will then accept the rider's request, to which, the driver is obligated to follow through the requested ride (meeting the rider at the described starting point and driving the rider to the described end point). Upon completion, both, the driver and the rider, must agree on finishing the request, to which, an automatic payment will process the billings.
 
 ###Links to other pages of the wiki:
-* [Storyboard](https://github.com/CMPUT301F16T07/ACGMS/blob/master/docs/storyBoard1.pdf)
-* [Glossary](https://github.com/CMPUT301F16T07/ACGMS/wiki/Glossary)
-* [Release Planning](https://github.com/CMPUT301F16T07/ACGMS/wiki/Release-Planning)
 * [User Stories](https://github.com/CMPUT301F16T07/ACGMS/wiki/User-Stories)
+* [Storyboard](https://github.com/CMPUT301F16T07/ACGMS/blob/master/docs/storyBoard1.pdf)
+* [Release Planning](https://github.com/CMPUT301F16T07/ACGMS/wiki/Release-Planning)
+* [Glossary](https://github.com/CMPUT301F16T07/ACGMS/wiki/Glossary)
