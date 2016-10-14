@@ -1,1 +1,5 @@
-Welcome to the ACGMS wiki!
+Alfred!!
+
+Alfred is a simple android application that allows users to perform ride-sharing between each other. A user can be a driver and a rider. A driver can search for recent ride requests, and a rider to post requests for rides. 
+
+To start the process, a rider must describe the starting point and end point of their ride, as well as suggesting a price of the entire trip. A driver will then accept the rider's request, to which, the driver is obligated to follow through the requested ride (meeting the rider at the described starting point and driving the rider to the described end point). Upon completion, both, the driver and the rider, must agree on finishing the request, to which, an automatic payment will process the billings.
