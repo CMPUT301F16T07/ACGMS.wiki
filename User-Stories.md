@@ -1,21 +1,21 @@
 **Requests**  
 
-US 01.01.01  
+[US 01.01.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-01.01.01)    
 As a rider, I want to request rides between two locations.  
 
-US 01.02.01  
+[US 01.02.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-01.02.01)  
 As a rider, I want to see current requests I have open.  
 
-US 01.03.01  
+[US 01.03.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-01.03.01)  
 As a rider, I want to be notified if my request is accepted.  
 
-US 01.04.01  
+[US 01.04.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-01.04.01)  
 As a rider, I want to cancel requests.  
 
-US 01.05.01  
+[US 01.05.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-01.05.01)  
 As a rider, I want to be able to phone or email the driver who accepted a request.  
 
-US 01.06.01  
+[US 01.06.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/US-01.06.01)  
 As a rider, I want an estimate of a fair fare to offer to drivers.  
 
 US 01.07.01  
