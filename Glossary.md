@@ -1,19 +1,19 @@
 <h1>Glossary</h1>
 
-Rider: A user is a rider if they can only request trips. 
+**Rider**: A user is a rider if they can only request trips. 
 
-Driver: A user is a driver if they are only able to bid on rider request. 
+**Driver**: A user is a driver if they are only able to bid on rider request. 
 
-Offline: A user is offline if they have lost connection to the Alfred server.
+**Offline**: A user is offline if they have lost connection to the Alfred server.
 
-ETA: Estimated Time of Arrival, this is the time you should expect to arrive at the desired location. 
+**ETA**: Estimated Time of Arrival, this is the time you should expect to arrive at the desired location. 
 
-<a href="https://en.wikipedia.org/wiki/Geolocation">Geolocation</a>: Identification of the real-world geographic location of an object. -Wikipedia
+**<a href="https://en.wikipedia.org/wiki/Geolocation">Geolocation</a>**: Identification of the real-world geographic location of an object. -Wikipedia
 
-Fare Estimate: The fair estimate is a simple calculation comprised of the s
+**Fare Estimate**: The fair estimate is a simple calculation comprised of the s
 tartup cost, distance cost, and estimated time of travel cost. Although this is subject to change if the length of the trip is decreased or increased in the event of a different time of travel. 
 
-Complete Ride: In order to complete a ride both parties must agree the ride is over. The rider will say that the ride is over, and the driver will have to confirm. If there is a dispute, this will be solved using the location trackers of both phones.
+**Complete Ride**: In order to complete a ride both parties must agree the ride is over. The rider will say that the ride is over, and the driver will have to confirm. If there is a dispute, this will be solved using the location trackers of both phones.
 
 Username: Username must be unique along with the credit card information entered when an account is created.
 
