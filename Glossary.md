@@ -8,6 +8,8 @@ Offline: A user is offline if they have lost connection to the Alfred server.
 
 ETA: Estimated Time of Arrival, this is the time you should expect to arrive at the desired location. 
 
+<a href="https://en.wikipedia.org/wiki/Geolocation">Geolocation</a>: Identification of the real-world geographic location of an object. -Wikipedia
+
 Fare Estimate: The fair estimate is a simple calculation comprised of the s
 tartup cost, distance cost, and estimated time of travel cost. Although this is subject to change if the length of the trip is decreased or increased in the event of a different time of travel. 
 
@@ -41,3 +43,7 @@ Settings Icon: to show you all of the settings, and also includes changing betwe
 Phone Icon: allows the user to press the phone icon and instantly call the driver if you are the rider, and vice versa.
 
 Email Icon: allows the user to press the email icon and instantly email the driver if you are the rider, and vice versa.
+
+Sources:
+- <a href="https://en.wikipedia.org/wiki/Geolocation">https://en.wikipedia.org/wiki/Geolocation</a>
+- <a href="https://en.wikipedia.org/wiki/Cache_(computing)">https://en.wikipedia.org/wiki/Cache_(computing)</a>
