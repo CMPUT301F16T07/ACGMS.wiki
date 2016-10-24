@@ -1,4 +1,4 @@
-<h3>As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.</h3>  
+<h3>Corresponding UserStory: As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously.</h3>  
 
 **Title** : Choose a driver  
 
