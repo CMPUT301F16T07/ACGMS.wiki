@@ -1,4 +1,4 @@
-<h3>As a driver, I want to be notified if my ride offer was accepted.</h3>
+<h3>Corresponding UserStory: As a driver, I want to be notified if my ride offer was accepted.</h3>
 
 
 **Actor**: System
