@@ -1,4 +1,4 @@
-<h3>As a rider, I want to be notified if my request is accepted.</h3>  
+<h3>Corresponding UserStory: As a rider, I want to be notified if my request is accepted.</h3>  
 
 **Title** : Notify rider if request is accepted X  
 
