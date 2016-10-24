@@ -1,3 +1,5 @@
+##Click on any of the user stories below to view its corresponding user case
+
 **Requests**  
 
 [US 01.01.01](https://github.com/CMPUT301F16T07/ACGMS/wiki/User-Case-01.01.01)    
