@@ -1,5 +1,7 @@
 <h1>Glossary</h1>
 
+###elastic search server: ela1.ookoo.co:9200
+
 **Rider**: A user is a rider if they can only request trips. 
 <br><br>
 **Driver**: A user is a driver if they are only able to bid on rider request. 
