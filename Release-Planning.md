@@ -12,7 +12,7 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
 #Tasks to be done by Project 4 deadline(sorted by userstory number):
 ##Planned ‘Must-do’ features:
 ###User story that must be completed: Users should be able to request and accept each other. 
-* **US 01.01.01**    --- ~~8 Nov 2016~~
+* **US 01.01.01**    --- ~~8 Nov 2016~~ **ACCOMPLISHED**
     * As a rider, I want to request rides between two locations. 
     * Priority: 4
 <br><br>
