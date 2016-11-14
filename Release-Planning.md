@@ -22,9 +22,8 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
     * Priority: 4
 <br><br>
 * **US 01.04.01**   ---  ~~15 Nov 2016~~ **ACCOMPLISHED**
-
-    *As a rider, I want to cancel requests. 
-    *Priority: 3
+    * As a rider, I want to cancel requests. 
+    * Priority: 3
 <br><br>
 * **US 03.01.01**    --- ~~15 Nov 2016~~ **ACCOMPLISHED**
     * As a user, I want a profile with a unique username and my contact information.  (username is a must, contact info, maybe not)
