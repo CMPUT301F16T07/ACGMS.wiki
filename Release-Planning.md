@@ -16,7 +16,7 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
     * As a rider, I want to request rides between two locations. 
     * Priority: 4
 <br><br>
-* **US 01.02.01**   ---  8 Nov 2016
+* **US 01.02.01**   ---  ~~8 Nov 2016~~ **ACCOMPLISHED**
     * As a rider, I want to see current requests I have open. 
     * Priority: 4
 <br><br>
@@ -32,7 +32,7 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
     * As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.  (but not payment)
     * Priority: 5
 <br><br>
-* **US 05.02.01**  ---   14 Nov 2016
+* **US 05.02.01**  ---   ~~14 Nov 2016~~ **ACCOMPLISHED**
     * As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations. 
     * Priority: 4
 <br><br>
@@ -54,11 +54,11 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
     * As a rider, I want to be notified if my request is accepted. 
     * Priority: 3
 <br><br>
-* **US 01.04.01**   ---  15 Nov 2016
+* **US 01.04.01**   ---  ~~15 Nov 2016~~ **ACCOMPLISHED**
     *As a rider, I want to cancel requests. 
     *Priority: 3
 <br><br>
-* **US 03.01.01**    --- 15 Nov 2016
+* **US 03.01.01**    --- ~~15 Nov 2016~~ **ACCOMPLISHED**
     * As a user, I want a profile with a unique username and my contact information.  (username is a must, contact info, maybe not)
     * Priority: 3
 <br><br>
@@ -79,7 +79,7 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
     * As a rider, I want to confirm the completion of a request and enable payment. 
     * Priority: 2
 <br><br>
-* **US 03.02.01**   ---  28 Nov 2016
+* **US 03.02.01**   ---  ~~28 Nov 2016~~ **ACCOMPLISHED**
     * As a user, I want to edit the contact information in my profile.  
     * Priority: 1
 <br><br>
@@ -103,7 +103,7 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
     * As a driver, I want to accept requests that will be sent once I get connectivity again. 
     * Priority: 2
 <br><br>
-* **US 10.01.01**  ---   20 Nov 2016
+* **US 10.01.01**  ---   ~~20 Nov 2016~~**ACCOMPLISHED**
     * As a rider, I want to specify a start and end geo locations on a map for a request. 
     * Priority: 1
 <br><br>
