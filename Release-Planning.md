@@ -37,6 +37,14 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
     * As a rider, I want to specify a start and end geo locations on a map for a request. 
     * Priority: 1
 <br><br>
+* **US 10.02.01**  ---   ~~16 Nov 2016~~ **ACCOMPLISHED**
+    * As a driver, I want to view start and end geo locations on a map for a request. 
+    * Priority: 1
+<br><br>
+* **US 01.06.01**  ---   ~~24 Nov 2016~~ **ACCOMPLISHED**
+    * As a rider, I want an estimate of a fair fare to offer to drivers. 
+    * Priority: 1
+<br><br>
 
 #Updated Tasks to be done by Project 5 deadline(sorted by userstory number):
 ##Planned ‘Must-do’ features:
@@ -78,10 +86,6 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
     * As a rider, I want to be able to phone or email the driver who accepted a request. 
     * Priority: 1
 <br><br>
-* **US 01.06.01**  ---   24 Nov 2016
-    * As a rider, I want an estimate of a fair fare to offer to drivers. 
-    * Priority: 1
-<br><br>
 * **US 01.07.01**  ---   24 Nov 2016
     * As a rider, I want to confirm the completion of a request and enable payment. 
     * Priority: 2
@@ -105,8 +109,5 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
 * **US 08.04.01** ---    28 Nov 2016
     * As a driver, I want to accept requests that will be sent once I get connectivity again. 
     * Priority: 2
-<br><br>
-* **US 10.02.01**  ---   16 Nov 2016
-    * As a driver, I want to view start and end geo locations on a map for a request. 
-    * Priority: 1
+
 
