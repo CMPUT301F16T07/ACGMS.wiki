@@ -45,6 +45,10 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
     * As a rider, I want an estimate of a fair fare to offer to drivers. 
     * Priority: 1
 <br><br>
+* **US 02.01.01**  ---   ~~18 Nov 2016~~ **ACCOMPLISHED**
+    * As a rider or driver, I want to see the status of a request that I am involved in 
+    * Priority: 4
+<br><br>
 
 #Updated Tasks to be done by Project 5 deadline(sorted by userstory number):
 ##Planned ‘Must-do’ features:
@@ -53,10 +57,6 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
 * **US 01.08.01**    --- 18 Nov 2016
     * As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously. 
     * Priority: 5
-<br><br>
-* **US 02.01.01**  ---   18 Nov 2016
-    * As a rider or driver, I want to see the status of a request that I am involved in 
-    * Priority: 4
 <br><br>
 * **US 05.01.01** ---    18 Nov 2016
     * As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.  (but not payment)
