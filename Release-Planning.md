@@ -94,7 +94,7 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
     * Priority: 2
 <br><br>
 * **US 03.03.01**  ---   28 Nov 2016
-    *As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.  
+    * As a user, I want to, when a username is presented for a thing, retrieve and show its contact information.  
     * Priority: 1
 <br><br>
 * **US 04.01.01**   ---  28 Nov 2016
