@@ -54,26 +54,29 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
 ##Planned ‘Must-do’ features:
 ###User story that must be completed: Users should be able to request and accept each other. 
 
-* **US 01.08.01**    --- 18 Nov 2016
+* **US 01.08.01**    --- ~~18 Nov 2016~~ **ACCOMPLISHED**
     * As a rider, I want to confirm a driver's acceptance. This allows us to choose from a list of acceptances if more than 1 driver accepts simultaneously. 
     * Priority: 5
 <br><br>
+* **US 08.03.01**   ---  ~~28 Nov 2016~~ **ACCOMPLISHED**
+    * As a rider, I want to make requests that will be sent once I get connectivity again. 
+    * Priority: 2
+<br><br>
+* **US 05.03.01** ---    ~~18 Nov 2016~~ **ACCOMPLISHED**
+    * As a driver, I want to see if my acceptance was accepted. 
+    * Priority: 5
+<br><br>
+* **US 08.01.01**  ---   ~~22 Nov 2016~~ **ACCOMPLISHED**
+    * As an driver, I want to see requests that I already accepted while offline. 
+    * Priority: 4
+<br><br>
+* **US 08.02.01**    --- ~~22 Nov 2016~~ **ACCOMPLISHED**
+    * As a rider, I want to see requests that I have made while offline. 
+    * Priority: 4
 * **US 05.01.01** ---    18 Nov 2016
     * As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.  (but not payment)
     * Priority: 5
 <br><br>
-* **US 05.03.01** ---    18 Nov 2016
-    * As a driver, I want to see if my acceptance was accepted. 
-    * Priority: 5
-<br><br>
-* **US 08.01.01**  ---   22 Nov 2016
-    * As an driver, I want to see requests that I already accepted while offline. 
-    * Priority: 4
-<br><br>
-* **US 08.02.01**    --- 22 Nov 2016
-    * As a rider, I want to see requests that I have made while offline. 
-    * Priority: 4
-
 * **US 01.03.01** ---    22 Nov 2016 
     * As a rider, I want to be notified if my request is accepted. 
     * Priority: 3
@@ -101,10 +104,6 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
 * **US 04.02.01** ---    28 Nov 2016
     * As a driver, I want to browse and search for open requests by keyword. 
     * Priority: 1
-<br><br>
-* **US 08.03.01**   ---  28 Nov 2016
-    * As a rider, I want to make requests that will be sent once I get connectivity again. 
-    * Priority: 2
 <br><br>
 * **US 08.04.01** ---    28 Nov 2016
     * As a driver, I want to accept requests that will be sent once I get connectivity again. 
