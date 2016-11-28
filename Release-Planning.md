@@ -110,25 +110,25 @@ We classify everything rated 1-2 as not significant for the project part 4 deadl
     * As a driver, I want to accept requests that will be sent once I get connectivity again. 
     * Priority: 2
 <br><br>
-* **US 1.09.01** (added 2016-11-14)  ~~28 Nov 2016~~ **ACCOMPLISHED**
+* **US 1.09.01** (added 2016-11-14) ---  ~~28 Nov 2016~~ **ACCOMPLISHED**
     * As a rider, I should see a description of the driver's vehicle.
 <br><br>
-* **US 1.10.01 (added 2016-11-14) ~~28 Nov 2016~~ **ACCOMPLISHED**
+* **US 1.10.01 (added 2016-11-14) ---  ~~28 Nov 2016~~ **ACCOMPLISHED**
     * As a rider, I want to see some summary rating of the drivers who accepted my offers.
 <br><br>
-* **US 1.11.01 (added 2016-11-14) ~~28 Nov 2016~~ **ACCOMPLISHED**
+* **US 1.11.01 (added 2016-11-14) --- ~~28 Nov 2016~~ **ACCOMPLISHED**
     * As a rider, I want to rate a driver for his/her service (1-5).
 <br><br>
-* **US 03.04.01 (added 2016-11-14) ~~28 Nov 2016~~ **ACCOMPLISHED**
+* **US 03.04.01 (added 2016-11-14) --- ~~28 Nov 2016~~ **ACCOMPLISHED**
     * As a driver, in my profile I can provide details about the vehicle I drive.
 <br><br>
-* **US 04.03.01 (added 2016-11-14) ~~28 Nov 2016~~ **ACCOMPLISHED**
+* **US 04.03.01 (added 2016-11-14) --- ~~28 Nov 2016~~ **ACCOMPLISHED**
     * As a driver, I should be able filter request searches by price per KM and price.
 <br><br>
-* **US 04.04.01 (added 2016-11-14) ~~28 Nov 2016~~ **ACCOMPLISHED**
+* **US 04.04.01 (added 2016-11-14) --- ~~28 Nov 2016~~ **ACCOMPLISHED**
     * As a driver, I should be able to see the addresses of the requests.
 <br><br>
-* **US 04.05.01 (added 2016-11-14) ~~28 Nov 2016~~ **ACCOMPLISHED**
+* **US 04.05.01 (added 2016-11-14) --- ~~28 Nov 2016~~ **ACCOMPLISHED**
     * As a driver, I should be able to search by address or nearby an address.
 
 
