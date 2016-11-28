@@ -19,5 +19,6 @@ To start the process, a rider must describe the starting point and end point of 
 * [User Test Cases](https://github.com/CMPUT301F16T07/ACGMS/blob/newMainBranch/app/src/androidTest/java/com/ualberta/cs/alfred/MainActivityTest.java)
 * [Release Planning](https://github.com/CMPUT301F16T07/ACGMS/wiki/Release-Planning)
 * [Glossary](https://github.com/CMPUT301F16T07/ACGMS/wiki/Glossary)
+* [Video](http://alfred.ookoo.co)
 
   
