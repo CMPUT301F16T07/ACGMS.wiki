@@ -12,7 +12,7 @@ To start the process, a rider must describe the starting point and end point of 
 ###Links to other pages of the wiki:
 * [User Stories](https://github.com/CMPUT301F16T07/ACGMS/wiki/User-Stories)
 * [Storyboard](https://github.com/CMPUT301F16T07/ACGMS/blob/newMainBranch/blob/master/docs/storyBoard1.pdf) Click on link and download the image.If you zoom in, might take some time to buffer the image and make it clear
-* [UML Diagram](https://github.com/CMPUT301F16T07/ACGMS/blob/newMainBranch/blob/master/docs/AlfredUMLupdated.pdf)
+* [UML Diagram](https://github.com/CMPUT301F16T07/ACGMS/blob/newMainBranch/blob/master/docs/Alfred_Proj5.pdf)
 * [User Test Cases](https://github.com/CMPUT301F16T07/ACGMS/blob/newMainBranch/app/src/androidTest/java/com/ualberta/cs/alfred/MainActivityTest.java)
 * [Release Planning](https://github.com/CMPUT301F16T07/ACGMS/wiki/Release-Planning)
 * [Glossary](https://github.com/CMPUT301F16T07/ACGMS/wiki/Glossary)
